@@ -1,0 +1,8 @@
+# License keys — never commit these
+.env
+
+# Generated log files
+logs/*.log
+
+# FluentBit runtime state
+/tmp/flb-*
